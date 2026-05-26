@@ -1,0 +1,759 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    font-family: 'Montserrat', sans-serif;
+}
+body {display: flex;
+}
+
+img{ object-fit: cover;
+}
+
+a { color: inherit;
+    text-decoration: none;
+} 
+
+.vinte {
+    width: 22%;
+    height: 100vh;
+    text-align: center;
+    justify-content: center;
+    position: sticky;
+    top: 0px;
+    background-color: rgb(248, 246, 246);
+}
+
+.imgradius {
+    margin-top: 50px;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+}
+
+.umul {
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-items: center;
+}
+.umul li {
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: rgb(67, 60, 60);
+    line-height: 29px;
+}
+.umul li:hover {
+    color: black;
+    border-bottom: solid 1px black;
+}
+.louie {
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+}
+
+.newsletter { 
+    margin-top: 25vh;
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 27px;
+    color: rgba(0, 0, 0, 0.8);
+}
+.formvinte {
+    margin-top: 1vh;
+    position: relative;
+    text-align: center;
+}
+.formvinte input {
+    width: 25vh;
+    height: 5.5vh;
+    border: solid 1px rgb(236, 228, 213);
+    margin-bottom: 1.5vh;
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color:rgb(153, 153, 153);
+    padding-bottom: 6px;
+    padding-top: 6px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.formvinte img {
+    height: 1.7vh;
+    width: 1.7vh;
+    position: absolute;
+    left: 22vh;
+    top: 28%
+}
+.oitenta {
+    width: 78%;
+    display: flex;
+    flex-direction: column;
+}
+
+.sec1 {
+    background-color:rgb(204, 183, 143);
+    width: 100%;
+    height: 22.5vh;
+}
+
+.ulcollection {
+    display: flex;
+    list-style: none;
+    align-items: flex-start;
+    margin-top: 6.5vh;
+    margin-left: 35vh;
+}
+
+.ulcollection li {
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 18px;
+    color: rgba(0, 0, 0, 0.5);
+    margin-right: 1vh;
+    border-bottom: solid 2px rgba(0, 0, 0, 0.1);
+    letter-spacing: 1px;
+}
+
+#collectionblack {
+    color: black;
+}
+
+.mycollection {
+    margin-left: 39vh;
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 60px;
+    margin-top: 1.2vh;
+}
+
+.sec2 {
+    width: 100%;
+    height: 350vh;
+    padding-left: 20vh;
+    padding-right: 20vh;
+    padding-top: 8vh;
+}
+
+.bloggigante {
+    width: 100%;
+    height: 336vh;
+    display: flex;
+}
+
+
+.divE {
+    height: 380vh;
+    width: 64%;
+    display: flex;
+    flex-direction: column;
+}
+.contain {
+    display: flex;
+    margin-bottom: 9.8vh;
+}
+.divE img {
+    width: 37.45vh;
+    height: 31.68vh;
+}
+.divED {
+    width: 37.45vh;
+    height: 31.68vh;
+    background-color: rgb(255, 255, 255);
+    padding-top: 2.5vh;
+    padding-left: 2.5vh;
+}
+.divED h1 {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 27px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 1vh;
+}
+
+.divED h2 {
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 25px;
+    color:rgb(191, 191, 191);
+    margin-bottom: 2vh;
+}
+.divED span {
+    color: black;
+    font-family: 'Montserrat',Arial, sans-serif;
+    margin-left: 1vh;
+    margin-right: 1vh;
+}
+
+.divED p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 27px;
+    color:rgb(153, 153, 153);
+    font-family: 'Montserrat',Arial, sans-serif;
+    margin-bottom: 2.5vh;
+}
+
+.divED h3 {
+    color:rgb(204, 183, 143);
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 27px;
+}
+
+.bolas {
+    display: flex;
+}
+.numeros {
+    border-radius: 50%;
+    width: 6%;
+    height: 4vh;
+    color: rgb(204, 183, 143);
+    background-color: white;
+    text-align: center;
+    justify-content: center;
+    margin-right: 0.5vh;
+    border: solid 1px rgb(204, 183, 143);
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 40px;
+}
+.numerosgold {
+    border-radius: 50%;
+    width: 6%;
+    height: 4vh;
+    color: white;
+    background-color: rgb(204, 183, 143);
+    text-align: center;
+    justify-content: center;
+    margin-right: 0.5vh;
+    border: solid 1px rgb(204, 183, 143);
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 40px;
+}
+
+
+.divD {
+    padding-top: 3.7vh;
+    width: 32.55%;
+    height: 336vh;
+    margin-left: 4vh;
+    background-color: rgb(248, 249, 250);
+}
+
+.form {
+    position: relative;
+    text-align: center;
+}
+.form input {
+    width: 80%;
+    height: 5.5vh;
+    border: solid 1px rgb(211, 211, 211);
+    margin-bottom: 1.5vh;
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color:rgb(153, 153, 153);
+    padding-bottom: 6px;
+    padding-top: 6px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.form img {
+    height: 1.7vh;
+    width: 1.7vh;
+    position: absolute;
+    left: 30vh;
+    top: 28%
+}
+
+.divcaragories {
+    margin-top: 8vh;
+    padding-left: 4vh;
+    padding-right: 4vh;
+    height: 30vh;
+    width: 100%;
+}
+
+.divcaragories h1 {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color:rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+    margin-bottom: 3vh
+}
+
+.divcaragories h5 {
+
+    color: black;
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 27px;
+    letter-spacing: 0px;
+    margin-top: 1.7vh;
+    margin-bottom: 1vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.divcaragories hr {
+    background-color:rgb(204, 204, 204);
+    margin-top: 0.5vh;
+    height: 0.09px;
+    border: 0px;
+
+}
+.divcaragories span {
+    font-size: 15px;
+    align-items: right;
+    color: rgb(204, 204, 204);
+    right: 100%;
+    line-height: 27px;
+    
+}
+
+.divpopular {
+    margin-top: 11vh;
+    width: 100%;
+    height: 40vh;
+    padding-left: 4vh;
+    padding-right: 4vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.divpopular h1 {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color:rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+    margin-bottom: 3vh
+}
+
+.blockpopular {
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    gap: 2.5vh;
+    margin-bottom: 1vh;
+}
+
+.blockpopular img {
+    width: 8.3vh;
+    height: 8.3vh;
+}
+
+.divDD {
+    height: 12vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.divDD h2 {
+    color: black;
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 15.95px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.divDD h2:hover {
+    color:rgb(204, 183, 143);
+}
+
+.divDD img {
+    width: 1.4vh;
+    height: 1.4vh;
+    margin-right: 0.5vh
+}
+
+.divDD h3 {
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    color:rgb(128, 128, 128);
+    margin-right: 0.1vh;
+}
+
+.tagcloud {
+    margin-top: 15vh;
+    padding-left: 4vh;
+    padding-right: 4vh;
+    height: 15vh;
+    width: 100%;
+}
+.tagcloud h1 {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color:rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+    margin-bottom: 3vh;
+}
+.blocktag {
+    width: 100%;
+    height: 15vh;
+    display: flex;
+}
+
+.ultag {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 1vh;
+    width: 100%;
+    height: 10vh;
+    padding: 0px;
+    
+}
+.tagcloud li {
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 20px;
+    color: black;
+    font-family: 'Montserrat',Arial, sans-serif;
+    border: solid 1px rgb(211, 211, 211);
+    width: fit-content;
+    height: fit-content;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    margin-bottom: 7px;
+    border-radius: 4px;
+}
+
+.fonth1 {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color:rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+    margin-bottom: 3vh;
+    padding-left: 4vh;
+    padding-right: 4vh;
+}
+.fonth1WHITE {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color: white;
+    letter-spacing: 2px;
+    margin-bottom: 3vh;
+   padding-left: 3vh;
+    padding-right: 3vh;
+}
+
+.blocknewletter {
+    background-color:rgb(99, 99, 99);
+    height: 40vh;
+    width: 92%;
+    margin-left: 15px;
+    margin-top: 7vh;
+}
+.blocknewletter p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 27px;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: 'Montserrat',Arial, sans-serif;
+    padding-left: 3vh;
+    padding-right: 3vh;
+}
+
+.form2 {
+    padding-left: 3vh;
+    padding-right: 3vh;
+    margin-top: 2vh;
+}
+
+.form2 input {
+    width: 100%;
+    height: 5.5vh;
+    border: solid 1px rgb(211, 211, 211);
+    margin-bottom: 1.5vh;
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color:rgba(235, 235, 235, 0.7);
+    background-color: rgb(100, 100, 100);
+    border: solid 1px rgba(255, 255, 255, 0.2);
+    padding-left: 9.4px;
+}
+
+.form2 button {
+    width: 100%;
+    height: 5vh;
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    background-color: white;
+    border: 0px;
+}
+
+
+
+.divparagraph {
+    margin-top: 8vh;
+    padding-left: 4vh;
+    height: 30vh;
+    width: 100%;
+}
+.divparagraph h1 {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color:rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+    margin-bottom: 3vh
+}
+
+.divparagraph p {
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-size: 14.5px;
+    font-weight: 500;
+    line-height: 27px;
+    color: rgb(153, 153, 153);
+    width: 90%
+}
+
+.divarchives {
+    margin-top: 8vh;
+    padding-left: 4vh;
+    padding-right: 4vh;
+    height: 37vh;
+    width: 100%;
+}
+
+.divarchives h1 {
+    font-family: 'Poppins',Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    color:rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+    margin-bottom: 3vh
+}
+
+.divarchives h5 {
+
+    color: black;
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 27px;
+    letter-spacing: 0px;
+    margin-top: 1.7vh;
+    margin-bottom: 1vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.divarchives hr {
+    background-color:rgb(204, 204, 204);
+    margin-top: 0.5vh;
+    height: 0.09px;
+    border: 0px;
+
+}
+.divarchives span {
+    font-size: 15px;
+    align-items: right;
+    color: rgb(204, 204, 204);
+    right: 100%;
+    line-height: 27px;
+    
+}
+
+
+
+.sec3 {
+    background-color: #242423;
+    width: 100%;
+    height: 39vh;
+    display: flex;
+    color: white;
+    flex-wrap: wrap;
+    margin-top: 3vh;
+
+}
+
+.recent {
+    margin-top: 8vh;
+    margin-left: 25vh;
+    background-color: #242423;
+    height: 20vh;
+}
+.recent h4 {
+    letter-spacing: 3px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Poppins',Arial, sans-serif;
+}
+.recent img {
+    width: 10.5vh;
+    height: 10.5vh;
+}
+
+.div01 {
+    margin-top: 4.5vh;
+    display: flex;
+    width: 10.5vh;
+    height: 10.5vh;
+}
+
+.div02 {
+    display: flex;
+    width: 10.5vh;
+    height: 10.5vh;
+}
+
+
+
+.archives {
+    width: 23%;
+    height: 33vh;
+    margin-top: 8vh;
+    margin-left: 16vh;
+    letter-spacing: 3px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5vh;
+    font-family: 'Poppins',Arial, sans-serif;
+}
+
+.archives h4 {
+    margin-bottom: 4.4vh;
+}
+.archives h5 {
+
+    color:rgba(255, 255, 255, 0.5);
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    margin-top: 1.5vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.archives hr {
+    background-color: rgba(84, 77, 77, 0.5);
+    margin-top: 0.5vh;
+    height: 0.09px;
+    border: 0px;
+
+}
+.archives span {
+    font-size: 15px;
+    align-items: right;
+    color: white;
+    right: 100%;
+    
+}
+
+.have {
+    margin-top: 8vh;
+    height: 20vh;
+    width: 30%;
+    margin-left: 3vh;
+    letter-spacing: 3px;
+    font-size: 16px;
+    font-weight: 600;
+}
+.have ul {
+    list-style: none;
+    padding: 0px;
+
+}
+.have li {
+    display: flex;
+    align-items: flex-start;
+    color:rgba(255, 255, 255, 0.5);
+    font-family: 'Montserrat',Arial, sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 0px;
+}
+.mapa {
+    margin-top: 5vh;
+}
+
+#celular { color: white;
+    margin-top: 2vh;
+    
+}
+
+#envelope {
+    color: white;
+    margin-top: 2vh;
+    
+}
+.have img {
+    width: 4%;
+    height: 1.5vh;
+   object-fit: contain;
+    margin-right: 3vh;
+    margin-left: 0.5vh;
+
+}
+
+#imgmapa {
+    width: 6%;
+    height: 2.5vh;
+    margin-left: 0vh;
+}
+
+.copyright {
+    width: 100%;
+    background-color: #242423;
+    height: 19vh;
+}
+
+.copyright p {
+    margin-top: 6vh;
+    margin-left: 23vh;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 25px;
+    color:rgba(255, 255, 255, 0.5)
+}
+
+.copyright img {
+    height: 1.5vh;
+    width: 1.5vh;
+}
